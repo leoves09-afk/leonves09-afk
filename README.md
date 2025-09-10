@@ -6,3 +6,5 @@
 - spille spill
 - spille fotball
 - bade
+### Valg
+jeg valgte IM fordi jeg synes det er viktig og gjøre noe man kan få en god jobb av mens man liker pc og teknologi samtidig.
