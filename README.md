@@ -1,2 +1,3 @@
 # leonves09-afk
-my personal repository
+### Om meg selv
+- hei jeg heter leon, jeg er 16 år.
