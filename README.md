@@ -8,3 +8,5 @@
 - bade
 ### Valg
 jeg valgte IM fordi jeg synes det er viktig og gjøre noe man kan få en god jobb av mens man liker pc og teknologi samtidig.
+### Hva jeg håper og lære
+jeg håper og lære hvordan man styrer programmer og hvordan man hvirkelig får styr på sin egen pc.
